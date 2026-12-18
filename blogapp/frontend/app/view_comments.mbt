@@ -83,9 +83,9 @@ fn Model::view_comments_section(
               ],
             ) <| "Delete",
           ],
-          @html.p(
-            style=["color: #475569", "font-size: 14px", "line-height: 1.6"],
-          ) <| comment.content,
+          view_markdown(comment.content, [
+            "color: #475569", "font-size: 14px", "line-height: 1.6",
+          ]),
         ]
       })
     },

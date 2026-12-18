@@ -75,7 +75,7 @@ let pinned_badge_style : Array[String] = [
 
 ///|
 let detail_content_style : Array[String] = [
-  "font-size: 14px", "line-height: 1.7", "color: #555", "margin-bottom: 16px", "white-space: pre-wrap",
+  "font-size: 14px", "line-height: 1.7", "color: #555", "margin-bottom: 16px",
 ]
 
 ///|

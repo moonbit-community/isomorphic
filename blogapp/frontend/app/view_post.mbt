@@ -44,14 +44,9 @@ fn Model::view_post_detail(
                   "line-height: 1.3", "letter-spacing: -0.5px",
                 ],
               ) <| post.title,
-              @html.div(
-                style=[
-                  "white-space: pre-wrap", "line-height: 1.8", "font-size: 16px",
-                  "color: #334155",
-                ],
-              ) <| [
-                @html.text(post.content),
-              ],
+              view_markdown(post.content, [
+                "line-height: 1.8", "font-size: 16px", "color: #334155",
+              ]),
               @html.div(
                 style=[
                   "margin-top: 36px", "padding-top: 20px", "border-top: 1px solid #f0f0f5",
