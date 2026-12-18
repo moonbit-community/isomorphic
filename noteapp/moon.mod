@@ -12,6 +12,7 @@ import {
   "moonbit-community/sqlite3@0.2.2",
   "moonbitlang/x@0.5.5",
   "moonbitlang/async@0.22.4",
+  "yuxuan-fan/moonmark@0.30.0",
 }
 
 warnings = "+missing_doc+unnecessary_annotation"

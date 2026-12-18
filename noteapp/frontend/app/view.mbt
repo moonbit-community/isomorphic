@@ -83,7 +83,7 @@ pub fn Model::view(
                   @html.nothing
                 },
                 // Content
-                @html.div(style=detail_content_style) <| note.content,
+                view_markdown(note.content, detail_content_style),
                 // Stats bar
                 @html.div(style=stats_bar_style) <| [
                   view_stat_badge(

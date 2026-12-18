@@ -4,6 +4,7 @@ import {
   "moonbit-community/rabbita/html",
   "moonbit-community/rabbita/http",
   "moonbitlang/core/json",
+  "yuxuan-fan/moonmark/src" @moonmark,
 }
 
 warnings = "+unnecessary_annotation"
